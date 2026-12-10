@@ -58,7 +58,7 @@
 
   /* Hero */
   .hero{padding:72px 0 88px;background:radial-gradient(1200px 500px at 85% 0%, var(--ivory), var(--white) 70%)}
-  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero .wrap{display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
   .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold-light);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--gold-deep);background:var(--white);margin-bottom:22px}
   .badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(184,146,74,.6);animation:pulse 2s infinite}
   @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(184,146,74,0)}100%{box-shadow:0 0 0 0 rgba(184,146,74,0)}}
@@ -193,21 +193,6 @@
         </div>
       </div>
 
-      <div class="phone-stage" aria-hidden="true">
-        <div class="phone">
-          <div class="screen">
-            <div class="notch"></div>
-            <div class="rec"><i></i>REC</div>
-            <div class="timer" id="timer">00:00</div>
-            <div class="grid3"></div>
-            <div class="focus"></div>
-            <div class="play"></div>
-            <div class="shutter"></div>
-          </div>
-        </div>
-        <div class="tag t1"><b>✦</b> Light that flatters</div>
-        <div class="tag t2"><b>✦</b> Edit on your phone</div>
-      </div>
     </div>
   </section>
 
@@ -253,8 +238,6 @@ document.querySelectorAll('.kit-form').forEach(function(f){
       .catch(function(){m.textContent='Something went wrong, please try again.';m.hidden=false;b.disabled=false;b.innerHTML=t;});
   });
 });
-// Recording timer on the phone
-(function(){var s=0,el=document.getElementById('timer');setInterval(function(){s=(s+1)%600;el.textContent=('0'+Math.floor(s/60)).slice(-2)+':'+('0'+s%60).slice(-2)},1000)})();
 </script>
 </body>
 </html>
